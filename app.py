@@ -10,8 +10,8 @@ app.secret_key = os.environ.get('FLASK_SECRET', 'change-this-secret-in-productio
 
 @app.route('/')
 def index():
-    # Keep index for testing if you want to serve full site from Render.
-    return render_template('index.html')
+    return jsonify({"message": "Backend activo", "status": "ok"})
+
 
 @app.route('/api/species')
 def list_species():
